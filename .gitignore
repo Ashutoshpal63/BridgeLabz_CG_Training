@@ -1,0 +1,12 @@
+# Java compiler and build outputs
+*.class
+*.jar
+*.war
+/target/
+/build/
+/out/
+
+# IDE metadata
+.idea/
+.vscode/
+*.iml
