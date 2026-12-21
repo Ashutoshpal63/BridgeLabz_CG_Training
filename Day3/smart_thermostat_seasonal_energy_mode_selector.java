@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day3;
 import java.util.Scanner;
 public class smart_thermostat_seasonal_energy_mode_selector {
     public static void main(String[] args){
