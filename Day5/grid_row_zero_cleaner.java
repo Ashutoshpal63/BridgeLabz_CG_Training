@@ -1,5 +1,4 @@
 package Bridge_lab.Day5;
-import java.util.Scanner;
 public class grid_row_zero_cleaner {
     public static void main(String[] args){
         int[][] grid={{1,1,1},{1,0,1},{1,1,1}};
