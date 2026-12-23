@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day1;
 import java.util.Scanner;
 public class calendar_next_day {
     public static void main(String[] args){

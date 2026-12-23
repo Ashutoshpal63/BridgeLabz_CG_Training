@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day2;
 import java.util.Scanner;
 public class warehouse_four_corner_overlap_rectangle_checker {
     public static void main(String[] args){

@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day2;
 import java.util.Scanner;
 public class three_factor_loan {
     public static void main(String[] args){

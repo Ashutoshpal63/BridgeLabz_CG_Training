@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day2;
 import java.util.Scanner;
 public class quadratic_equation_roots_nature_and_value_finder {
     public static void main(String[] args){

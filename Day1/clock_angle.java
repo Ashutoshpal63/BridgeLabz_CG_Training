@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day1;
 import java.util.Scanner;
 public class clock_angle {
     public static void main(String[] args){

@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day1;
 import java.util.Scanner;
 public class annual_income_tax_collector {
     public static void main(String[]  args){

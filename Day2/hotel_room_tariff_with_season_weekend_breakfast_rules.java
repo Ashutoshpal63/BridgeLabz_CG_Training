@@ -1,4 +1,4 @@
-package Bridge_lab;
+package Bridge_lab.Day2;
 import java.util.Scanner;
 public class hotel_room_tariff_with_season_weekend_breakfast_rules {
     public static void main(String[] args){
